@@ -1,0 +1,6 @@
+@MCQ_BeReady.Api_HostAddress = http://localhost:5128
+
+GET {{MCQ_BeReady.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
