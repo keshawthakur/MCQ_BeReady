@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Application.DI
 {
-    public class ContainerExtensionService
+    public static class ContainerExtensionService
     {
     }
 }

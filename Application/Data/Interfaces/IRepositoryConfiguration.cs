@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Application.Data.Interfaces
 {
-    internal interface IRepositoryConfiguration
+    public interface IRepositoryConfiguration
     {
         string GetDBConnectionString();
     }

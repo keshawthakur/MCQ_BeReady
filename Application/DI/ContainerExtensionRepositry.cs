@@ -17,7 +17,7 @@ namespace Application.DI
             var dbConnectionString = config.GetConnectionString("DefaultConnection");
             if(string.IsNullOrWhiteSpace(dbConnectionString)) throw new Exception("Database connection string is not available.");
 
-            services.AddTransient<IRepositoryConfiguration, RepositoryConfiguration>();
+            services.AddTransient(typeof(IRepositoryConfiguration),option=>new RepositoryConfiguration(dbConnectionString));
         }
     }
 }

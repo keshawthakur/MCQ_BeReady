@@ -7,11 +7,16 @@ using System.Threading.Tasks;
 
 namespace Application.Data.Services
 {
-    internal class RepositoryConfiguration : IRepositoryConfiguration
+    public class RepositoryConfiguration : IRepositoryConfiguration
     {
+        private readonly string _dbConnectionString;
+        public RepositoryConfiguration(string dbConnectionString)
+        {
+            _dbConnectionString = dbConnectionString;
+        }
         public string GetDBConnectionString()
         {
-            throw new NotImplementedException();
+            return _dbConnectionString;
         }
     }
 }
